@@ -1,0 +1,45 @@
+# Terraform state files — never commit these (state can hold private keys and passwords)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.tfstate.lock.info
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive variable files
+terraform.tfvars
+
+# Key pairs — never commit private keys
+*.pem
+*.key
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan output
+*.tfplan
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts — Terraform's archive provider regenerates the Lambda zip on every apply
+phase5-ai/summarise_sales.zip
+
+# Run outputs — produced by running the lab, specific to one account
+phase5-ai/response.json
+phase5-ai/results.csv
+phase5-ai/summary.txt
+phase5-ai/executive_summary.md
+
+# Personal / local-only files
+AZURE-TO-AWS-MAPPING.md
+docs/*.html
+.vscode/
